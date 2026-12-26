@@ -1,0 +1,22 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and temporary files
+*.log
+firebase-debug.log*
+firestore-debug.log*
+
+# Dependencies and local caches
+node_modules/
+.firebase/

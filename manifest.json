@@ -1,0 +1,46 @@
+{
+  "name": "UniPulse ERP | University Management",
+  "short_name": "UniPulse",
+  "description": "University management and campus portal for academics, assessments, attendance, and finance.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1D63ED",
+  "background_color": "#FFFFFF",
+  "categories": ["education", "productivity", "business"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234F63EB'/%3E%3Cstop offset='100%25' stop-color='%23312E81'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='44' fill='url(%23g)'/%3E%3Cpath d='M56 54v52c0 22 18 38 40 38s40-16 40-38V54h-22v50c0 10-8 18-18 18s-18-8-18-18V54H56z' fill='%23FFFFFF'/%3E%3Ccircle cx='146' cy='48' r='12' fill='%2334D399'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234F63EB'/%3E%3Cstop offset='100%25' stop-color='%23312E81'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M148 140v140c0 60 48 104 108 104s108-44 108-104V140h-58v134c0 28-22 48-50 48s-50-20-50-48V140h-58z' fill='%23FFFFFF'/%3E%3Ccircle cx='390' cy='128' r='30' fill='%2334D399'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Open UniPulse OS Dashboard",
+      "url": "./#dashboard"
+    },
+    {
+      "name": "Online Quizzes",
+      "short_name": "Quizzes",
+      "description": "Attempt or manage timed cohort quizzes",
+      "url": "./#quizzes"
+    },
+    {
+      "name": "Attendance QR",
+      "short_name": "Attendance",
+      "description": "Rotating Classroom QR Check In & Tracker",
+      "url": "./#attendance"
+    }
+  ]
+}

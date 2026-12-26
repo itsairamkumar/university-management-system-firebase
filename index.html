@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<!--
+  UniPulse ERP | University Management System & Campus ERP
+  Copyright (c) 2026 A Sairam Kumar Patro
+  Website: https://itsairamkumar.com
+  All rights reserved.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1D63ED" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="A Sairam Kumar Patro" />
+  <meta name="copyright" content="Copyright 2026 A Sairam Kumar Patro" />
+  <meta name="description" content="UniPulse ERP is a university management platform for student admissions, classroom QR attendance, question banks, online quizzes, CBCS grading, fee receipts, and campus operations." />
+  <meta name="keywords" content="university management system, campus ERP, college student portal, question bank generator, online quiz grading, CBCS CGPA calculator, attendance QR system, university fee management" />
+  <link rel="canonical" href="https://itsairamkumar.com/" />
+
+  <!-- Open Graph & Social Discovery Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UniPulse ERP | University Management and Campus Portal" />
+  <meta property="og:description" content="Manage university academics, exam papers, rotating attendance QR, fee ledgers, and student portals from one unified workspace." />
+  <meta property="og:site_name" content="UniPulse ERP" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="UniPulse ERP | University Management and Campus Portal" />
+  <meta name="twitter:description" content="Unified campus ERP for registrars, department heads, faculty, finance teams, and students." />
+
+  <title>UniPulse ERP | University Management and Campus Portal</title>
+
+  <!-- Structured Data (JSON-LD SoftwareApplication Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "UniPulse ERP",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, iOS, Android",
+    "url": "https://itsairamkumar.com",
+    "author": {
+      "@type": "Person",
+      "name": "A Sairam Kumar Patro",
+      "url": "https://itsairamkumar.com"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "A Sairam Kumar Patro",
+      "url": "https://itsairamkumar.com"
+    },
+    "description": "University management system and campus ERP covering admissions, CBCS courses, exam paper authoring, timed quizzes, attendance tracking, fee collection, and student services.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    }
+  }
+  </script>
+
+  <!-- Inline SVG Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D63ED'/%3E%3Cpath d='M19 18v17c0 8 6 13 13 13s13-5 13-13V18h-6.5v16.5c0 4-2.8 6.5-6.5 6.5s-6.5-2.5-6.5-6.5V18H19z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%231D63ED'/%3E%3Cpath d='M52 50v48c0 22 17 37 38 37s38-15 38-37V50h-20v46c0 10-8 18-18 18s-18-8-18-18V50H52z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tailwind.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* Prevent FOUC / Tailwind CDN shrink flash before JS + utility styles finish first frame */
+    body.pre-ready #auth-overlay,
+    body.pre-ready #app-shell {
+      opacity: 0;
+      visibility: hidden;
+    }
+    #auth-overlay,
+    #app-shell {
+      transition: opacity 0.16s ease;
+    }
+  </style>
+</head>
+<body class="pre-ready">
+  <!-- ======================================================================
+       1. FUTURISTIC SPATIAL 100dvh AUTHENTICATION OVERLAY
+       ====================================================================== -->
+  <div id="auth-overlay">
+    <div class="auth-card">
+      <!-- Left Compact Role Preview Pane -->
+      <div class="auth-hero-pane">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <div class="brand-mark-lg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-[14px] font-bold tracking-tight text-slate-900">UniPulse</span>
+                <span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-blue-100 text-[#1D63ED]">ERP</span>
+              </div>
+              <div class="text-[10.5px] text-slate-500">University Management Portal</div>
+            </div>
+          </div>
+          <span class="spatial-live-chip">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span id="auth-firebase-status">Online</span>
+          </span>
+        </div>
+
+        <div class="spatial-pass-card my-3.5" id="spatial-role-preview">
+          <div class="flex items-center justify-between gap-2 mb-3 min-w-0">
+            <div class="min-w-0">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-[#1D63ED] truncate" id="sp-role-tag">ADMINISTRATION</div>
+              <div class="text-sm font-bold text-slate-900 truncate" id="sp-role-name">Dr. Arvind Deshmukh</div>
+              <div class="text-[11px] text-slate-500 truncate" id="sp-role-sub">Vice Chancellor and Registrar</div>
+            </div>
+            <div class="w-9 h-9 rounded-xl bg-[#1D63ED] text-white font-bold text-xs flex items-center justify-center shrink-0" id="sp-role-avatar">AD</div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 mb-2.5">
+            <div class="spatial-metric">
+              <div class="text-[9.5px] text-slate-400">Plan</div>
+              <div class="text-xs font-bold text-slate-900" id="sp-metric-1">Full Suite</div>
+            </div>
+            <div class="spatial-metric">
+              <div class="text-[9.5px] text-slate-400">Scope</div>
+              <div class="text-xs font-bold text-slate-900" id="sp-metric-2">All Depts</div>
+            </div>
+            <div class="spatial-metric">
+              <div class="text-[9.5px] text-slate-400">Access</div>
+              <div class="text-xs font-bold text-[#1D63ED]" id="sp-metric-3">Full Control</div>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-slate-100 text-[10.5px] text-slate-500 truncate" id="sp-role-highlight">
+            Admissions, examinations, promotions, and campus finance
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-3 border-t border-slate-200/70 text-[10.5px] text-slate-500">
+          <span>Session 2026 to 2027</span>
+          <span>6 Campus Roles</span>
+          <span>Verified Portal</span>
+        </div>
+      </div>
+
+      <!-- Right Compact Auth Form -->
+      <div class="auth-form-pane">
+        <div class="auth-header-row flex items-center justify-between gap-2 mb-3.5">
+          <div>
+            <h1 id="auth-form-title" class="text-base font-bold text-slate-900">Sign in</h1>
+            <p class="text-[11px] text-slate-500">Enter your university credentials</p>
+          </div>
+          <div class="segmented-control shrink-0">
+            <button type="button" id="tab-signin" class="seg-btn active">Sign in</button>
+            <button type="button" id="tab-register" class="seg-btn">Student signup</button>
+          </div>
+        </div>
+
+        <form id="signin-form" class="space-y-2.5">
+          <div>
+            <label class="field-label" for="signin-email">University email</label>
+            <div class="relative">
+              <input id="signin-email" type="email" class="field-input py-2 pl-9 text-xs" placeholder="name@unipulse.edu.in" required autocomplete="username" />
+              <svg class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between">
+              <label class="field-label" for="signin-password">Password</label>
+              <button type="button" id="btn-forgot-password" class="text-[11px] font-medium text-[#1D63ED] hover:underline">Forgot password</button>
+            </div>
+            <div class="relative">
+              <input id="signin-password" type="password" class="field-input py-2 pl-9 pr-12 text-xs" placeholder="Enter your password" required autocomplete="current-password" />
+              <svg class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <button type="button" id="btn-toggle-pass" class="text-[10.5px] font-semibold text-slate-500 hover:text-[#1D63ED] absolute right-3 top-1/2 -translate-y-1/2 bg-transparent border-0 cursor-pointer">Show</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 text-[11px]">
+            <label class="inline-flex items-center gap-1.5 text-slate-600 cursor-pointer">
+              <input id="chk-fill-demo-pass" type="checkbox" class="rounded border-slate-300 text-[#1D63ED]" checked />
+              <span>Autofill demo password</span>
+            </label>
+            <span id="auth-error-msg" class="text-red-600 font-medium text-[11px] text-right"></span>
+          </div>
+          <button type="submit" id="btn-signin-submit" class="btn-primary w-full py-2 text-xs">Sign in</button>
+        </form>
+
+        <form id="register-form" class="space-y-2.5 hidden">
+          <div>
+            <label class="field-label" for="reg-name">Full name</label>
+            <input id="reg-name" type="text" class="field-input py-2 text-xs" placeholder="Rohan Verma" required />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label class="field-label" for="reg-email">Email</label>
+              <input id="reg-email" type="email" class="field-input py-2 text-xs" placeholder="student@unipulse.edu" required />
+            </div>
+            <div>
+              <label class="field-label" for="reg-password">Password (min 6)</label>
+              <input id="reg-password" type="password" class="field-input py-2 text-xs" placeholder="Create password" minlength="6" required />
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-600 bg-blue-50/70 border border-blue-100 rounded-lg p-2">
+            New student accounts require Registrar ID verification before accessing records.
+          </p>
+          <button type="submit" class="btn-primary w-full py-2 text-xs">Create student account</button>
+        </form>
+
+        <div class="mt-3.5 pt-3 border-t border-slate-100">
+          <div class="flex items-center justify-between gap-2 mb-2 flex-wrap">
+            <span class="text-[11px] font-semibold text-slate-700">Quick role preview</span>
+            <div class="segmented-control">
+              <button type="button" id="demo-mode-sandbox" class="seg-btn active">Demo mode</button>
+              <button type="button" id="demo-mode-firebase" class="seg-btn">Live account</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5" id="sandbox-role-pills">
+            <button type="button" class="spatial-role-tile" data-demo-role="ADMIN"><span class="srt-code">AD</span><span class="srt-lbl">Admin</span></button>
+            <button type="button" class="spatial-role-tile" data-demo-role="HOD"><span class="srt-code">HD</span><span class="srt-lbl">HOD</span></button>
+            <button type="button" class="spatial-role-tile" data-demo-role="FACULTY"><span class="srt-code">FC</span><span class="srt-lbl">Faculty</span></button>
+            <button type="button" class="spatial-role-tile" data-demo-role="ACCOUNTS"><span class="srt-code">AC</span><span class="srt-lbl">Accounts</span></button>
+            <button type="button" class="spatial-role-tile" data-demo-role="STUDENT"><span class="srt-code">ST</span><span class="srt-lbl">Student</span></button>
+            <button type="button" class="spatial-role-tile" data-demo-role="PARENT"><span class="srt-code">PA</span><span class="srt-lbl">Parent</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       2. MAIN APPLICATION SHELL (Full-Width Top Header + Separate 3-Column Body)
+       ====================================================================== -->
+  <div id="app-shell" class="hidden">
+    <div id="mobile-backdrop" class="mobile-backdrop"></div>
+
+    <!-- FULL-WIDTH MODERN TOP HEADER (Clean, spacious, zero clutter) -->
+    <header class="topbar">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Mobile Drawer Button (<=900px) & Desktop Rail Toggle (>900px) -->
+        <button type="button" id="btn-mobile-menu" class="mobile-menu-btn" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <button type="button" id="btn-toggle-rail" class="desktop-rail-btn icon-btn-soft" title="Toggle navigation" aria-label="Toggle navigation">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18"/></svg>
+        </button>
+
+        <!-- Brand Logo & Wordmark -->
+        <div class="flex items-center gap-2.5 shrink-0 pr-3">
+          <span class="brand-mark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </span>
+          <div class="hidden sm:flex items-center gap-1.5">
+            <span class="text-[15.5px] font-bold text-slate-900 tracking-tight">UniPulse</span>
+            <span class="px-1.5 py-0.5 rounded-md text-[9.5px] font-bold bg-blue-50 text-[#1D63ED]">ERP</span>
+          </div>
+        </div>
+
+        <!-- Pill Command Search -->
+        <div class="search-box">
+          <svg class="search-icon-left" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="global-search" placeholder="Search students, courses, fees..." aria-label="Search" />
+          <kbd class="search-kbd">/</kbd>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <!-- Sleek Single Role Selector Pill (Demo Mode Only) -->
+        <div id="sandbox-banner" class="hidden items-center">
+          <div id="sandbox-live-switcher"></div>
+        </div>
+
+        <!-- Hidden Install Hook (kept for PWA controller, primary install lives in sidebar footer) -->
+        <div id="pwa-install-banner" class="hidden">
+          <button type="button" id="btn-banner-install" class="hidden">Install</button>
+          <button type="button" id="btn-banner-dismiss" class="hidden">Dismiss</button>
+        </div>
+
+        <!-- Circular Alerts Bell -->
+        <button type="button" id="btn-alerts-toggle" class="icon-btn-circle relative" title="Toggle live alerts" aria-label="Toggle live alerts">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span id="alerts-dot" class="w-2 h-2 rounded-full bg-slate-300 absolute top-1.5 right-1.5"></span>
+          <span id="alerts-label" class="sr-only">Alerts</span>
+        </button>
+
+        <!-- Primary Action Pill CTA -->
+        <button type="button" id="btn-topbar-add" class="btn-primary-pill text-xs">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>
+          <span id="topbar-add-label">New admission</span>
+        </button>
+
+        <!-- Clean Profile Chip -->
+        <button type="button" id="btn-header-profile" class="profile-chip">
+          <div id="sb-user-avatar" class="avatar-sm">AD</div>
+          <div class="hidden lg:block leading-tight text-left">
+            <div id="sb-user-name" class="text-xs font-semibold text-slate-900">Dr. Arvind Deshmukh</div>
+            <div id="sb-user-role" class="text-[10.5px] text-slate-500">Admin</div>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- SEPARATE 3-COLUMN WORKSPACE BELOW HEADER -->
+    <div class="workspace-grid">
+      <!-- LEFT SIDEBAR (Refined Collapsible Accordion Navigation) -->
+      <aside class="sidebar" id="app-sidebar" aria-label="Primary Navigation">
+        <!-- Subtle Session Context Strip (Zero duplicate logo bloat) -->
+        <div class="sidebar-session-bar rail-hide">
+          <span class="text-[11px] font-semibold text-slate-400">Academic Session</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-[#1D63ED] text-[10.5px] font-semibold shrink-0" id="sidebar-session-label">2026 to 2027</span>
+        </div>
+
+        <!-- Accordion Navigation -->
+        <nav class="sidebar-nav-scroll" id="sidebar-nav"></nav>
+
+        <!-- Sidebar Footer -->
+        <div class="sidebar-footer">
+          <div class="sidebar-promo-card rail-hide">
+            <div class="flex items-center justify-between">
+              <span id="footer-tier-badge" class="text-xs font-bold text-slate-800">Pro plan</span>
+              <span id="footer-conn-badge" class="meta-tag-dot">Local demo</span>
+            </div>
+            <button type="button" id="btn-sidebar-install" class="btn-primary w-full text-[11.5px] py-1.5 mt-2 hidden">Install UniPulse App</button>
+          </div>
+          <button type="button" id="btn-logout" class="nav-item text-slate-500 hover:text-red-600 hover:bg-red-50/70" title="Sign out">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            <span class="nav-label">Sign out</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- CENTER MAIN COLUMN -->
+      <div class="main-column">
+        <main class="main-content" id="view-root" tabindex="-1"></main>
+      </div>
+
+      <!-- RIGHT PANEL (Dashboard Only, Aligned cleanly under Full-Width Header) -->
+      <aside class="right-panel" id="right-panel" aria-label="Calendar and Schedule">
+        <div id="rp-calendar-section"></div>
+        <div id="rp-queue-section"></div>
+        <div id="rp-spotlight-section"></div>
+      </aside>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Mobile Navigation"></nav>
+  </div>
+
+  <!-- ======================================================================
+       3. MODALS & TOASTS
+       ====================================================================== -->
+  <dialog id="app-modal" class="app-modal">
+    <div class="modal-header">
+      <h3 id="modal-title" class="text-[15px] font-bold text-slate-900">Modal</h3>
+      <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close modal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+    <div id="modal-footer" class="modal-footer hidden"></div>
+  </dialog>
+
+  <dialog id="ios-install-modal" class="app-modal" style="max-width:420px;">
+    <div class="modal-header">
+      <h3 class="text-[15px] font-bold text-slate-900">Install UniPulse on iPhone or iPad</h3>
+      <button type="button" id="ios-modal-close" class="icon-btn" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body space-y-3 text-sm text-slate-600">
+      <p class="text-xs text-slate-500">Use Safari's Share menu to add UniPulse to your home screen:</p>
+      <div class="flex items-start gap-3 p-3 rounded-xl bg-blue-50/60 border border-blue-100">
+        <span class="w-5 h-5 rounded-full bg-[#1D63ED] text-white text-[11px] font-bold flex items-center justify-center shrink-0">1</span>
+        <div class="text-xs">Tap the <strong>Share</strong> icon in Safari's bottom toolbar.</div>
+      </div>
+      <div class="flex items-start gap-3 p-3 rounded-xl bg-blue-50/60 border border-blue-100">
+        <span class="w-5 h-5 rounded-full bg-[#1D63ED] text-white text-[11px] font-bold flex items-center justify-center shrink-0">2</span>
+        <div class="text-xs">Scroll down and choose <strong>Add to Home Screen</strong>.</div>
+      </div>
+      <div class="flex items-start gap-3 p-3 rounded-xl bg-blue-50/60 border border-blue-100">
+        <span class="w-5 h-5 rounded-full bg-[#1D63ED] text-white text-[11px] font-bold flex items-center justify-center shrink-0">3</span>
+        <div class="text-xs">Tap <strong>Add</strong> to open UniPulse in standalone mode.</div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- ======================================================================
+       4. DEDICATED PRINT TEMPLATES ROOT
+       ====================================================================== -->
+  <div id="print-root">
+    <section id="print-question-paper" class="print-sheet"></section>
+    <section id="print-answer-key" class="print-sheet"></section>
+    <section id="print-grade-card" class="print-sheet"></section>
+    <section id="print-hall-ticket" class="print-sheet"></section>
+    <section id="print-bonafide" class="print-sheet"></section>
+    <section id="print-fee-receipt" class="print-sheet"></section>
+    <section id="print-student-id" class="print-sheet"></section>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
