@@ -7,10 +7,21 @@ Desktop.ini
 .vscode/
 .idea/
 
+# Private Firebase config backup, private security rules, and service accounts
+firebase/firebase-config.local.js
+firebase/firestore.rules
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
 # Local environment and secrets
 .env
 .env.local
 .env.*.local
+
+# Real user upload spreadsheets (prevent accidental PII leaks)
+*.csv
+*.xlsx
+*.xls
 
 # Logs and temporary files
 *.log

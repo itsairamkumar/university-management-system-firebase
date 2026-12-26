@@ -16,7 +16,7 @@
  *    along with a Web Push VAPID key pair from Firebase Console -> Cloud Messaging.
  */
 
-const CACHE_NAME = 'unipulse-os-shell-v14';
+const CACHE_NAME = 'unipulse-os-shell-v15';
 const APP_SHELL_ASSETS = [
   './',
   './index.html',
